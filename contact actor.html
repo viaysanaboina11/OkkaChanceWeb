@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact the Actor</title>
+  </head>
+  <style>
+    *{
+        background-color: black;
+        font-family:Arial, Helvetica, sans-serif
+    }
+     button {
+      background-color: rgb(255, 208, 0);
+      width: 500px;
+      height: 50px;
+      border-radius: 8px;
+      border: none;
+      font-weight: bold;
+      font-size: large;
+    }
+    input {
+        font-size: large;
+        
+      background-color: rgb(33, 32, 32);
+      width: 500px;
+      height: 40px;
+      border-radius: 3px;
+      border: none;
+      color: aliceblue;
+    }
+    label {
+      font-size: larger;
+    }
+    span {
+      color: rgb(255, 218, 10);
+      font-weight: bolder;
+    }
+    h2{
+        color: rgb(255, 218, 10);   
+    }
+    h1{
+        color: azure;
+
+    }
+    .container{
+        margin-left: 40px;
+    }
+    header button {
+      background: none;
+
+      border: none;
+      font-size: 30px;
+      font-weight: bolder;
+      a {
+        background: none;
+        text-decoration: none;
+        color: gold;
+        float: left;
+      }
+    }
+    .error {
+        color: red;
+        font-size: 14px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+      }
+  </style>
+  <body>
+     <header>
+      <button><a href="aboutactor.html">&larr;</a></button>
+      <h3>About ACTOR</h3>
+    </header>
+   <form class="container"  onsubmit="return submitApp()">
+    <div >
+        <div >
+            <h2>Contact to Person</h2><br><br>
+            <h1 class="h2"><span>|</span> Connect To</h1>
+            <input type="text"class="labels"placeholder=" Enter Name" id="fname">
+             <div class="error" id="error-fname"></div></br>
+            <input type="text"class="labels"placeholder=" Contact Number" id="mobile">
+            <div class="error" id="error-mobile"></div></br>
+            <input type="text"class="labels"placeholder=" Email ID" id="email">
+            <div class="error" id="error-email" ></div></br>
+            <input type="text"class="labels"placeholder=" Location" id="location">
+            <div class="error" id="error-location"></div></br>
+            <input type="text"class="labels"placeholder=" About Character" id="about">
+            <div class="error" id="error-about"></div></br>
+            <button class="submit" >Submit</button>
+            </form>
+       </div>
+    </div>  
+    <script>
+    function submitApp() {
+      var isValid = true;
+
+      // Get all inputs
+      var fname = document.getElementById("fname").value;
+      var mobile = document.getElementById("mobile").value;
+      var email = document.getElementById("email").value;
+      var loca = document.getElementById("location").value;
+      var aboutchar = document.getElementById("about").value;
+       // Clear all error messages first
+      document.getElementById("error-fname").textContent = "";
+      document.getElementById("error-mobile").textContent = "";
+      document.getElementById("error-email").textContent = "";
+      document.getElementById("error-location").textContent = "";
+      document.getElementById("error-about").textContent = "";
+
+      // Regex Patterns
+      var fullnamePattern = /^[A-Za-z ]+$/;
+      var mobilePattern = /^[0-9]\d{10}$/;
+      var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+       // Now validate each field one by one
+       //name validation
+      if (fname === "") {
+        document.getElementById("error-fname").textContent =
+          "* Full Name is required";
+        isValid = false;
+      } else if (!fullnamePattern.test(fname)) {
+        document.getElementById("error-fname").textContent =
+          "* Only letters and spaces allowed";
+        isValid = false;
+      }
+//mobile number validation
+      if (mobile === "") {
+        document.getElementById("error-mobile").textContent =
+          "* Mobile number is required";
+        isValid = false;
+      } else if (!mobilePattern.test(mobile)) {
+        document.getElementById("error-mobile").textContent =
+          "* Enter valid 10-digit mobile number";
+        isValid = false;
+      }
+//email validation
+      if (email === "") {
+        document.getElementById("error-email").textContent =
+          "* Email is required";
+        isValid = false;
+      } else if (!emailPattern.test(email)) {
+        document.getElementById("error-email").textContent =
+          "* Enter valid email (e.g., abc@example.com)";
+        isValid = false;
+      }
+
+//location validation
+      if (loca === "") {
+        document.getElementById("error-location").textContent =
+          "* Location is required";
+        isValid = false;
+      } 
+     
+//about char
+      if (aboutchar === "") {
+        document.getElementById("error-about").textContent =
+          "*About the Characterization is required";
+        isValid = false;
+      } 
+     return isValid; 
+    }
+      </script> 
+    </body>
+    
+</html>

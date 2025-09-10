@@ -1,0 +1,130 @@
+
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+ body{
+    background-color: black;
+    margin: 10px 10px 10px 10px;
+    color: white;
+}
+.container {
+  padding: 15px;
+  padding-bottom: 80px;
+}
+.section{
+     margin-bottom: 0;
+     background-color: rgb(31, 29, 29);
+      border-radius: 10px;
+      margin-left: 0px;
+       margin-top: 80px; 
+}
+span{
+    font-weight: bolder;
+    color:  rgb(255, 218, 10);
+}
+.category{
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.actors{
+  background-color: #363636;
+  padding: 10px;
+  border-radius: 10px;
+  min-width: 120px;
+  flex: 0 0 auto;
+  text-align: center;
+  width: 300px;
+}
+img{
+    width:100%;
+    height: 300px;
+    border-radius: 9px;
+    object-fit: cover;
+}
+.actorcard{
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 10px;
+}
+
+
+.view{
+font-size: large;
+color: rgb(0, 120, 226);
+text-decoration: none;
+
+}
+.actors p{
+      margin: 20px 0 4px;
+  font-size:large;
+  color: #fff;
+  float: left;
+
+}
+.actors button{
+ background-color: #ffb400;
+  border: none;
+  border-radius: 50%;
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+  float: right;
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.nav{
+ position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: #111;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #333;
+}
+.nav button{
+    background-color: rgb(255, 218, 10);
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    margin-top: 10px; 
+}
+header a{
+    text-decoration: none;
+    color: #111; 
+}
+/* view all */
+.category1{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: 100px;
+}
+.actorcard1{
+    display: flex;
+    overflow-x: auto;
+    gap: 50px;
+    padding-bottom: 10px;
+    margin-top: 50px;
+}
+.container1{
+    margin-left: 0px;
+}
+
+

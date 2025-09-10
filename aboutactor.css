@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:black;
+    padding: px;
+}
+
+.container {
+    max-width: 1400px;
+    margin:auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+ header button{
+    background: none;
+    
+    border: none;
+    font-size: 30px;
+    font-weight: bolder;
+    a {
+            background: none;
+            text-decoration: none;
+            color: gold;
+    
+    
+        }
+    
+    
+}
+
+header h3 {
+    color: white;
+    font-size:24px;
+}
+
+.aboutactor {
+    color:white;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.actorimage img {
+    max-width: 100%;
+    height: auto;
+    
+    border-radius: 10px;
+}
+
+.actordetails {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info p {
+    color: rgb(185, 180, 180);
+    margin: 10px;
+    
+}
+
+.bio p {
+    color: white;
+    font-weight: bold;
+    margin: 5px;
+}
+.bio span{
+    color: rgb(185, 180, 180);
+}
+
+.movielist  .buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+.video{
+    display: flex;
+    gap: 50px;
+    margin-left: 80px;
+
+}
+
+.movielist button {
+    padding: 8px 15px;
+    background-color:rgb(32,32,32);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    a {
+            background: none;
+            text-decoration: none;
+            color:white;
+    
+    
+        }
+}
+.movielist p{
+    color: gold;
+    font-size: large;
+    font-weight: bold;
+}
+.movielist span {
+    color:white;
+    
+}
+
+
+
+.copies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.copies img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    
+}
+.connect button{
+    background-color: gold;
+    font-size: large;
+    font-weight: bold;
+    margin-left: 45%;
+    width: 200px;
+    height: 50px;
+    border: none;
+    
+    border-radius: 6px;
+    a{
+        text-decoration: none;
+        color:black;
+    }
+}

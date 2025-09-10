@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <script src="register.js"></script>
+    <style>
+      .container {
+        margin-left: 400px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: azure;
+        margin-top: 150px;
+      }
+      body {
+        background-color: black;
+      }
+      header {
+        float: right;
+      }
+      .heading {
+        color: rgb(255, 224, 21);
+        margin-top: 130px;
+        top: 0;
+        position: fixed;
+      }
+      span {
+        color: rgb(255, 218, 10);
+        font-weight: bolder;
+      }
+      button {
+        background-color: rgb(255, 208, 0);
+        width: 509px;
+        height: 50px;
+        border-radius: 8px;
+        border: none;
+        font-weight: bold;
+        font-size: large;
+      }
+      input {
+        background-color: rgb(33, 32, 32);
+        width: 500px;
+        height: 40px;
+        border-radius: 3px;
+        border: none;
+        color: azure;
+      }
+      .add {
+        width: 500px;
+        height: 80px;
+      }
+      .nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        height: 80px;
+        background: #111;
+        display: flex;
+        justify-content: space-around;
+        padding: 10px 0;
+        border-top: 1px solid #333;
+      }
+      .nav button {
+        background-color: rgb(255, 218, 10);
+        width: 100px;
+        height: 40px;
+        border-radius: 5px;
+        border: none;
+        font-weight: bold;
+        margin-top: 10px;
+      }
+      header a {
+        text-decoration: none;
+        color: #111;
+      }
+      .error {
+        color: red;
+        font-size: 14px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <header class="nav">
+        <button><a href="index.html" target="_blank">Home</a></button>
+        <button>
+          <a href="registration.html" target="_blank">Register</a>
+        </button>
+        <button><a href="contact us.html" target="_blank">Contact</a></button>
+      </header>
+    </div>
+
+    <h1 class="heading">Registration</h1>
+    <br />
+    <div class="container">
+      <h1><span>|</span> Enter Actor Details</h1>
+      <form onsubmit="return submitApp()">
+        <input type="text" id="fname" placeholder="Full Name" />
+        <div class="error" id="error-fname"></div>
+
+        <input type="text" id="mobile" placeholder="Mobile Number" />
+        <div class="error" id="error-mobile"></div>
+
+        <input type="text" id="sname" placeholder="Screen Name" />
+        <div class="error" id="error-sname"></div>
+
+        <input type="text" id="height" placeholder="Height" />
+        <div class="error" id="error-height"></div>
+
+        <input type="text" id="color" placeholder="Color" />
+        <div class="error" id="error-color"></div>
+
+        <input type="text" id="body" placeholder="Body Type" />
+        <div class="error" id="error-body"></div>
+
+        <input type="text" id="age" placeholder="Age" />
+        <div class="error" id="error-age"></div>
+
+        <input type="text" id="movies" placeholder="No of Movies Acted" />
+        <div class="error" id="error-movies"></div>
+
+        <input type="text" id="pmovies" placeholder="Popular Movie" />
+        <div class="error" id="error-pmovies"></div>
+
+        <input type="text" id="uploadmovies" placeholder="Upload movie Clip" />
+        <div class="error" id="error-uploadmovies"></div>
+
+        <input type="text" id="uploadpics" placeholder="Upload Photos/Stills" />
+        <div class="error" id="error-uploadpics"></div>
+
+        <input type="text" id="email" placeholder="Email ID" />
+        <div class="error" id="error-email"></div>
+
+        <input type="text" id="info" placeholder="Add Info" class="add" />
+        <div class="error" id="error-info"></div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
